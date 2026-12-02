@@ -14,6 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+💼 Odoo Developer
 ### 🛠 Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?logo=odoo&logoColor=white)
