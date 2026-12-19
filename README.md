@@ -26,7 +26,6 @@
 
 
 ### 🌐 Personal portfolio website
-A Django portfolio with pages for about, skills, experience, activities, project and contact.
 
 `Python` `Django` `HTML` `CSS` `JavaScript`
 
