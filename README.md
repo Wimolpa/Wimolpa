@@ -1,6 +1,6 @@
 # Hi, I'm Wimolpa In-kong 👋
 
-**Odoo Developer** at Duckgrammer Co., Ltd. I build, customize and upgrade ERP systems with Odoo (v17–v20), Python, PostgreSQL, XML and QWeb.
+**Odoo Developer** I build, customize and upgrade ERP systems with Odoo (v17–v20), Python, PostgreSQL, XML and QWeb.
 
 ## About me
 
@@ -24,10 +24,8 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-
 ### 🌐 Personal portfolio website
 https://myportfolio-myportfolio-eight.vercel.app/
-`Python` `Django` `HTML` `CSS` `JavaScript`
 
 ## Contact
 
